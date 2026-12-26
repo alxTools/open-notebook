@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "generatedBy": "SnapIt Forge",
+  "generatedAt": "2026-12-26T05:07:54.316Z",
+  "source": {
+    "fullName": "lfnovo/open-notebook",
+    "url": "https://github.com/lfnovo/open-notebook",
+    "license": "MIT",
+    "defaultBranch": "main"
+  },
+  "fork": {
+    "fullName": "alxTools/open-notebook",
+    "url": "https://github.com/alxTools/open-notebook",
+    "owner": "alxTools"
+  },
+  "target": {
+    "installRoot": "/opt/github-apps",
+    "label": "VPL8"
+  },
+  "statusPath": [
+    "discovered",
+    "preparing",
+    "pending",
+    "installing",
+    "installed"
+  ],
+  "rules": [
+    "Star is discovery only",
+    "Fork before changing anything",
+    "Commit + push every adaptation",
+    "Pending is not installed",
+    "Clone only — never execute repository scripts"
+  ]
+}

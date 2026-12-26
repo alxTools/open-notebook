@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "generatedBy": "SnapIt Forge",
+  "campaign": "ARSENAL / CYBER OPS",
+  "callsign": "open-notebook",
+  "classification": "TypeScript",
+  "glyph": "◇",
+  "monogram": "ON",
+  "palette": {
+    "id": "acid",
+    "accent": "#C1FF4D",
+    "name": "Acid Terminal"
+  },
+  "source": {
+    "fullName": "lfnovo/open-notebook",
+    "url": "https://github.com/lfnovo/open-notebook",
+    "license": "MIT"
+  },
+  "description": "An Open Source implementation of Notebook LM with more flexibility and features"
+}
